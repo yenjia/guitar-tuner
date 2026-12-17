@@ -1,0 +1,8 @@
+# build output
+build/
+# signing material: never commit
+*.jks
+*.keystore
+*.idsig
+# loose APKs (the published build lives in release/)
+/*.apk
